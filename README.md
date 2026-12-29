@@ -50,11 +50,14 @@ Other options:
 
 Per-game Settings -> Advanced -> Wrapper command:
 
-- Wrapper: `/home/microgod/.local/bin/input-repeater`
-- Arguments: `--button mouse4 --interval 10 --`
+- Wrapper: `input-repeater` (or `/home/microgod/.local/bin/input-repeater` if `~/.local/bin` is not in `PATH`)
+- Arguments: `--button mouse5 --interval 30 --`
+
+![Heroic Games Launcher wrapper command](docs/heroic-wrapper.png)
 
 The trailing `--` is required because Heroic appends the game command after the
-wrapper arguments.
+wrapper arguments. Use any button/interval from the options above (defaults are
+`--button mouse4 --interval 10`).
 
 ## In-game only
 
