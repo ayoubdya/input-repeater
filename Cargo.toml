@@ -1,0 +1,14 @@
+[package]
+name = "input-repeater"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Repeat any mouse or keyboard button while it is held"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+libc = "0.2"
+
+[profile.release]
+lto = true
+strip = true
