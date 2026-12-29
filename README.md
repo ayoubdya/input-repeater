@@ -50,7 +50,7 @@ Other options:
 
 Per-game Settings -> Advanced -> Wrapper command:
 
-- Wrapper: `input-repeater` (or `/home/microgod/.local/bin/input-repeater` if `~/.local/bin` is not in `PATH`)
+- Wrapper: `input-repeater`
 - Arguments: `--button mouse5 --interval 30 --`
 
 ![Heroic Games Launcher wrapper command](docs/heroic-wrapper.png)
